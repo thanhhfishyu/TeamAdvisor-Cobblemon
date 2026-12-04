@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "teamadvisor",
+  "version": "${version}",
+  "name": "Team Advisor",
+  "description": "Team analysis and Pokemon suggestions for Cobblemon, with Vietnamese and English UI.",
+  "authors": ["FishyuMC"],
+  "license": "MIT",
+  "icon": "assets/teamadvisor/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.fishyumc.teamadvisor.TeamAdvisorMain"],
+    "client": ["com.fishyumc.teamadvisor.TeamAdvisorClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "cobblemon": ">=1.8.0"
+  }
+}

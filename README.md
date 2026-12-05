@@ -1,3 +1,5 @@
+<p align="center"><img src="screenshots/icon.png" alt="Team Advisor" width="160"></p>
+
 # Team Advisor
 
 Team analysis and Pokémon suggestions for **Cobblemon**, with a Vietnamese and English interface.
@@ -31,6 +33,10 @@ Team analysis and Pokémon suggestions for **Cobblemon**, with a Vietnamese and 
 
 ![Suggestions](screenshots/2-suggestions.png)
 ![Opponent](screenshots/3-opponent.png)
+
+## Download
+
+Get `TeamAdvisor-1.0.0.jar` from the [Releases](../../releases) page (the "Source code" files are not the mod).
 
 ## How to open
 

@@ -97,6 +97,7 @@ public final class TypeChart {
     public static double against(String atk, List<String> defTypes, String ability) {
         double m = against(atk, defTypes);
         if (ability == null) return m;
+        atk = atk.toLowerCase(Locale.ROOT);
         String a = ability.toLowerCase(Locale.ROOT);
         String immune = IMMUNITY_ABILITIES.get(a);
         if (immune != null && immune.equals(atk)) return 0;
@@ -119,6 +120,7 @@ public final class TypeChart {
     }
 
     public static String abilityGivingImmunity(String atk, List<String> abilities) {
+        atk = atk.toLowerCase(Locale.ROOT);
         for (String ab : abilities) {
             if (atk.equals(IMMUNITY_ABILITIES.get(ab.toLowerCase(Locale.ROOT)))) return ab;
         }

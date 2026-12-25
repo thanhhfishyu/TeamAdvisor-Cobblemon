@@ -1,6 +1,7 @@
 /* Team Advisor - Copyright (c) 2026 FishyuMC - MIT License */
 package com.fishyumc.teamadvisor.gui;
 
+import java.util.Locale;
 import java.util.Map;
 
 /** Standard Pokemon type colours (ARGB) and a readable text colour for each chip. */
@@ -17,7 +18,7 @@ public final class TypeColors {
     }
 
     public static int background(String typeName) {
-        return BG.getOrDefault(typeName.toLowerCase(), 0xFF68708A);
+        return BG.getOrDefault(typeName.toLowerCase(Locale.ROOT), 0xFF68708A);
     }
 
     /** Dark text on light chips, white text on dark ones. */

@@ -3,6 +3,7 @@ package com.fishyumc.teamadvisor.analysis;
 
 import java.util.EnumSet;
 import java.util.LinkedHashSet;
+import java.util.Locale;
 import java.util.Set;
 
 /** The seven team roles, detected from moves, abilities and stat distribution. */
@@ -32,7 +33,7 @@ public enum Role {
     public static final Set<String> SUPPORT_ABILITIES = Set.of("intimidate", "friendguard", "healer");
 
     public String key() {
-        return "teamadvisor.role." + name().toLowerCase();
+        return "teamadvisor.role." + name().toLowerCase(Locale.ROOT);
     }
 
     static Set<Role> detect(MonInfo m, boolean doubles) {

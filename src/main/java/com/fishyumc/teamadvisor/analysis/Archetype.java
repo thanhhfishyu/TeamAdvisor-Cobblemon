@@ -3,6 +3,7 @@ package com.fishyumc.teamadvisor.analysis;
 
 import java.util.EnumMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 
@@ -35,7 +36,7 @@ public enum Archetype {
     }
 
     public String key() {
-        return "teamadvisor.archetype." + name().toLowerCase();
+        return "teamadvisor.archetype." + name().toLowerCase(Locale.ROOT);
     }
 
     public static boolean isWeatherSetter(MonInfo m) {
